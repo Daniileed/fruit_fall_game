@@ -1,0 +1,98 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+
+body {
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+    background-image: url(image_2.jpeg);
+}
+
+
+.container {
+    display: flex;
+    margin-top:40px;
+}
+
+.data, .empty {
+    width:20%;
+}
+
+.empty {
+  margin-left: 40px;
+}
+
+.data {
+    display: flex;
+    flex-direction: column;
+    height: 350px;
+    justify-content: space-between;
+    background-color: rgb(209, 209, 209);
+    margin-right: 50px;
+    align-items: center;
+    border-radius: 50px;
+    padding-top:10px;
+    padding-bottom:10px;
+}
+
+.pause_button {
+    border: 0;
+    background: transparent;
+    box-sizing: border-box;
+    width: 0;
+    height: 74px;
+  
+    border-color: transparent transparent transparent #202020;
+    transition: 100ms all ease;
+    cursor: pointer;
+  
+    border-style: double;
+    border-width: 0px 0 0px 60px;
+  
+    &.paused {
+    border-style: solid;
+    border-width: 37px 0 37px 60px;
+    }
+  
+    &:hover {
+      border-color: transparent transparent transparent #404040;
+    }
+  }
+
+  .timer_field  {
+    font-size:40px;
+  }
+
+  .player_name, .score_field {
+    font-size: 30px;
+  }
+
+  .fruit_image {
+    height: 70px;
+    width: 70px;
+    border-style: solid;
+    border-color: black;
+  }
+
+#game_field {
+    width:60%;
+    height:95vh;
+    background-color: white;
+}
+
+.statistic {
+  border-collapse: collapse;
+  border: 1px solid;
+}
+
+.statistic,.statistic td, .statistic th {
+  text-align: center;
+  border-collapse: collapse;
+	border: 1px solid;
+  width: 40px;
+	height: 40px;
+  background-color: rgb(209, 209, 209);
+}
